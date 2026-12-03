@@ -1,4 +1,4 @@
-### Hi, I'm Shwan 👋
+### Hi, I'm Shwan Myat Nay Chi 👋
 
 Full-stack developer in Bangkok, Information Technology student (Software Engineering) from Assumption University.
 I build web apps end to end: React/Next.js frontends, Node.js APIs, PostgreSQL/Supabase data and real-time features with Socket.IO.
